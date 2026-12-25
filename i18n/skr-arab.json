@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"viki-desc": "وکی صفحیاں یا ویب صفحیاں دے وچکار لنکس دا نیٹ ورک گراف بݨیندے",
+	"viki-error-title": "خرابی:",
+	"viki-error-missing-pageTitle": "تہاکوں گھٹ توں گھٹ ہک صفحہ عنوان ݙیوݨا پوندے۔",
+	"viki-timeout-content-namespace": "وکی کیتے مواد نیم اسپیس گھنݨ دا ویلا مک ڳیا: $1۔ اہم نیم اسپیس تے طے تھیندا پیا ہے۔",
+	"viki-error-content-namespace": "وکی کیتے مواد نیم اسپیس گھنݨ وچ خرابی: $1۔ اہم نیم اسپیس تے طے تھیندا پیا ہے۔",
+	"viki-error-visit-node": "نوڈ تے ونڄݨ دی کوشش ویلے خرابی: $1۔",
+	"viki-error-external-links": "صفحے کیتے ٻاہرلے لنکس گھنݨ وچ خرابی: $1۔",
+	"viki-error-intrawiki-out": "صفحے کیتے اندرونی وکی ٻاہر ویندے لنکس گھنݨ وچ خرابی: $1۔",
+	"viki-error-intrawiki-in": "صفحے کیتے اندرونی وکی واپسی لنکس گھنݨ وچ خرابی: $1۔",
+	"viki-error-https-node": "نوڈ واضح کرݨ وچ خرابی: $1۔ تساں HTTPS تے چلدے پئے ہو؛ تساں ٻیاں وکیاں تائیں صرف HTTPS راہیں پڄ سڳدے ہو۔",
+	"viki-error-https-namespace": "وکی کیتے مواد نیم اسپیس گھنݨ وچ خرابی: $1۔ تساں HTTPS تے چلدے پئے ہو؛ تساں ٻیاں وکیاں تائیں صرف HTTPS راہیں پڄ سڳدے ہو۔",
+	"apihelp-getContentNamespaces-summary": "ایں وکی کیتے مواد ناں تھاں دی لسٹ گھنو۔"
+}
